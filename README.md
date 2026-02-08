@@ -1,4 +1,4 @@
-# Todo App Phase 2 - Multi-User Web Application
+# Todo App Phase 3 - Multi-User Web Application with Chatbot
 
 A modern, secure multi-user todo application built with Next.js, FastAPI, and Neon Serverless PostgreSQL. Features JWT-based authentication with Better Auth and a clean, responsive UI.
 
